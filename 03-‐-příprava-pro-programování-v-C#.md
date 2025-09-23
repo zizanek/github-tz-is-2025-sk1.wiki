@@ -37,12 +37,14 @@ dotnet --version
 
 `dotnet run` nebo `dotnet build`
 
-Programy v rámci cvičení budeme pojmenovávat takto (samozřejmě vy si je můžete pojmenovat, jak uznáte za vhodné, ale je dobré si zvolit nějaký systém).
+Programy v rámci cvičení budeme pojmenovávat systematicky (samozřejmě vy si je můžete pojmenovat, jak uznáte za vhodné, ale je dobré si zvolit nějaký systém).
 
+Příklad:
 ```
 program001-vypis-rady
-program002-vypis-rady
-...
+program002-soucet-cifer
+
+atd.
 
 ```
 
