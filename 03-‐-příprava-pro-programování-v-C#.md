@@ -56,5 +56,5 @@ atd.
 - **Run** → jen spustí program, výstup se zobrazí v terminálu.  
 - **Debug** → spustí program pod kontrolou debuggeru:
   - možnost zastavit kód na breakpointech  
-  - krokovat (F10/F11)  
+  - krokovat 
   - sledovat hodnoty proměnných  
