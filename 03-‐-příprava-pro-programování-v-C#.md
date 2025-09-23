@@ -19,3 +19,9 @@
 
 ---
 
+## 2. Ověření instalace
+
+V terminálu (VS Code nebo Windows) spustíme:  
+
+```bash
+dotnet --version
