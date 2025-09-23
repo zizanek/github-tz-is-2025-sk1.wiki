@@ -22,6 +22,21 @@
 ## 2. Ověření instalace
 
 V terminálu (VS Code nebo Windows) spustíme:  
+
 ```bash
 dotnet --version
 ```
+
+---
+
+## 3. Příklad založení projektu/programu a následné spuštění
+
+`dotnet new console -o <název-programu>`
+
+`cd <název-programu>`
+
+`dotnet run` nebo `dotnet build`
+
+
+
+
