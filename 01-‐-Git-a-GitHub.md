@@ -25,3 +25,6 @@
 ## Shrnutí
 - **Git** = nástroj pro verzování (lokálně na počítači).
 - **GitHub** = platforma, kde se Gitem vytvořené repozitáře dají ukládat, sdílet a spravovat online.
+
+## Odkazy
+- [Git - stažení instalačního souboru](https://git-scm.com/downloads)
