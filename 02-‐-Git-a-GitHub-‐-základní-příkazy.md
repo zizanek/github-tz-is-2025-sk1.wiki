@@ -10,6 +10,10 @@
 
 `git config user.email`
 
+`git config --local user.name "Vaše jméno"`
+
+`git config --local user.email "vas@email.cz"`
+
 
 
 
