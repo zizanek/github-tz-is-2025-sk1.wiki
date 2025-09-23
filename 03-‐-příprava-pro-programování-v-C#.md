@@ -3,7 +3,7 @@
 ## 1. Instalace
 
 1. **.NET SDK**  
-   - stáhneme z [(https://dotnet.microsoft.com/en-us/download)](https://dotnet.microsoft.com/en-us/download)  
+   - stáhneme z [https://dotnet.microsoft.com/en-us/download](https://dotnet.microsoft.com/en-us/download)  
    - SDK obsahuje vše potřebné pro kompilaci a běh C# programů  
 
 2. **Visual Studio Code**  
