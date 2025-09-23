@@ -4,6 +4,11 @@
 
 `git clone <HTTPS adresa repozitáře>`
 
+`git config --list`
+
+`git config user.name`
+
+`git config user.email`
 
 
 
