@@ -39,6 +39,11 @@ dotnet --version
 
 Programy v rámci cvičení budeme pojmenovávat takto (samozřejmě vy si je můžete pojmenovat, jak uznáte za vhodné, ale je dobré si zvolit nějaký systém).
 
-`program001-vypis-rady`
+```
+program001-vypis-rady
+program002-vypis-rady
+...
+
+```
 
 
