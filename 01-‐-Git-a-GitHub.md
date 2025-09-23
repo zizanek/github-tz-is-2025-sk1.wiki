@@ -1,4 +1,4 @@
-# Základní pojmy: Git a GitHub
+# Git a GitHub: základní pojmy
 
 ## Git
 - **Co to je:** Git je **nástroj pro verzování souborů** (version control system).
