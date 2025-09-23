@@ -7,7 +7,7 @@ zda v systému nezůstalo uložené přihlášení do GitHubu.
 1. Otevřeme **Ovládací panely**.
 2. Klikneme na **Uživatelské účty**.
 3. Otevřeme **Správce pověření**.
-4. Zvolíme **Pověření systému Windows**.
+4. Zvolíme **Pověření systému Windows** nebo **Přihlašovací údaje systému Windows".
 5. Najdeme všechny položky související s `github.com`.
 6. Tyto položky **odstraníme**.
    - Tím zajistíme, že na počítači nezůstane aktivní přihlášení jiného studenta.
