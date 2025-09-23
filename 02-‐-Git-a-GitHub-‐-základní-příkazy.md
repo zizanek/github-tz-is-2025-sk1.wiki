@@ -9,6 +9,6 @@
 
 
 
-##Související příkazy
+## Související příkazy
 
 Otevření složky pomocí VS CODE: **`code .`**
