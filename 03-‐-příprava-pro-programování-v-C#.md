@@ -1,4 +1,21 @@
-C#
+# Příprava pro programování v C#
 
-Instalace
-[.Net SDK](https://dotnet.microsoft.com/en-us/download)
+## 1. Instalace
+
+1. **.NET SDK**  
+   - stáhneme z [oficiálních stránek](https://dotnet.microsoft.com/en-us/download)  
+   - SDK obsahuje vše potřebné pro kompilaci a běh C# programů  
+
+2. **Visual Studio Code**  
+   - stáhneme systémový instalátor z [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download)  
+
+3. **Rozšíření ve VS Code**
+   - **C# Dev Kit** – hlavní rozšíření pro C# od Microsoftu  
+     - moderní, rychlé, podpora .NET 8/9  
+     - integrované ladění bez nutnosti generovat `launch.json`  
+   - **.NET Install Tool**  
+     - pomocník pro VS Code, který kontroluje instalaci .NET SDK a umí nabídnout stažení  
+     - není to SDK, jen podpora pro rozšíření  
+
+---
+
