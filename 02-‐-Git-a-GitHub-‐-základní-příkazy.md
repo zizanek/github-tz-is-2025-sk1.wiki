@@ -40,6 +40,10 @@ zda v systému nezůstalo uložené přihlášení do GitHubu.
 
 `git config --global --unset user.email`
 
+`git fetch`
+
+`git pull`
+
 
 
 ## Související příkazy
