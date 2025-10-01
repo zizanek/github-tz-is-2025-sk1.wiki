@@ -10,6 +10,17 @@ Parsování je převod z textové podoby na nějaký specifický typ, např. č�
 
 [Typový systém - IT Network](https://www.itnetwork.cz/csharp/zaklady/c-sharp-tutorial-typovy-system-podruhe-datove-typy-string)
 
+## Vstup hodnot do programu
+Do programu musíme většinou dostat nějakou hodnotu.
+
+
+**Jednoduché řešení - není dobré ho používat**
+```
+// Vstup hodnot do programu - špatně řešený`
+Console.Write("Zadejte první číslo řady: ");
+int first = int.Parse(Console.ReadLine());
+```
+
 
 
 
