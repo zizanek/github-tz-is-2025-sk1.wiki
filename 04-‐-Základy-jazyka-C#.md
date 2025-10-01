@@ -37,6 +37,8 @@ while(!int.TryParse(Console.ReadLine(), out first)) {
 ## Výstup hodnot - výpis na konzoli
 
 
+
+
 ## Způsob zápisu programu
 
 1) Klasický - píšeme vše včetně `namespace`, `class Program`, `static void Main(string[] args)` – hlavní metoda, odtud se spouští kód
