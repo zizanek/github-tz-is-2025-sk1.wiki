@@ -6,6 +6,13 @@ Proměnná v informatice je naprosto totéž, je to místo v paměti počítače
 ## Parsování
 Parsování je převod z textové podoby na nějaký specifický typ, např. číslo.
 
+## Datové typy
+
+[Typový systém - IT Network](https://www.itnetwork.cz/csharp/zaklady/c-sharp-tutorial-typovy-system-podruhe-datove-typy-string)
+
+
+
+
 
 
 # Zdroje: 
