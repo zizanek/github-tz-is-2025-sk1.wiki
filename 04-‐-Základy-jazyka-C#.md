@@ -15,7 +15,7 @@ Do programu musíme většinou dostat nějakou hodnotu.
 
 
 **Jednoduché řešení - není dobré ho používat**
-```
+```C#
 // Vstup hodnot do programu - špatně řešený`
 Console.Write("Zadejte první číslo řady: ");
 int first = int.Parse(Console.ReadLine());
@@ -23,7 +23,7 @@ int first = int.Parse(Console.ReadLine());
 
 **Řešení s kontrolou typu**
 Dokud nezadáme hodnotu správně, program nás nepustí dál.
-```
+```C#
 // Vstup hodnot do programu - správně řešený
 Console.Write("Zadejte první číslo řady (celé číslo): ");
 int first;
