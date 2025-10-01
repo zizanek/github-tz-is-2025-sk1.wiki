@@ -15,9 +15,20 @@ Do programu musíme většinou dostat nějakou hodnotu.
 
 
 **Jednoduché řešení - není dobré ho používat**
-``` // Vstup hodnot do programu - špatně řešený`
+```
+// Vstup hodnot do programu - špatně řešený`
 Console.Write("Zadejte první číslo řady: ");
 int first = int.Parse(Console.ReadLine());
+```
+
+**Řešení s kontrolou typu**
+```
+// Vstup hodnot do programu - správně řešený
+Console.Write("Zadejte první číslo řady (celé číslo): ");
+int first;
+while(!int.TryParse(Console.ReadLine(), out first)) {
+    Console.Write("Nezadali jste celé číslo. Zadejte první číslo řady znovu: ");
+}
 ```
 
 
