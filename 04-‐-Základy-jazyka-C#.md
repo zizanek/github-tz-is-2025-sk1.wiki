@@ -35,11 +35,27 @@ while(!int.TryParse(Console.ReadLine(), out first)) {
 
 
 ## Výstup hodnot - výpis na konzoli
+
+Toto je velmi užitečná a přehledná cesta, jak sestavovat řetězce, a určitě se ji vyplatí mnohdy použít místo běžné konkatenace pomocí operátoru +, pokud nebazírujeme na vysoké rychlosti. 
+
 ```C#
 int a = 10;
 int b = 20;
 int c = a + b;
 Console.WriteLine("Když sečteme {0} a {1}, dostaneme {2}", a, b, c);
+Console.ReadKey();
+```
+
+**Interpolace řetězců**
+Pokud chceme do řetězce v C# na určitá místa vložit nějaké proměnné, můžeme kromě zástupných znaků `{0}` apod. zapsat proměnné i přímo do řetězce obalením názvu proměnné do složených závorek. Takový řetězec poté musíme předsadit znakem `$`, aby C# věděl, že ve složených závorkách má očekávat proměnné a ejedná
+se o běžný text.
+
+
+```C#
+int a = 10;
+int b = 20;
+int c = a + b;
+Console.WriteLine($"Když sečteme {a} a {b}, dostaneme {c}");
 Console.ReadKey();
 ```
 
