@@ -35,9 +35,13 @@ while(!int.TryParse(Console.ReadLine(), out first)) {
 
 
 ## Výstup hodnot - výpis na konzoli
-
-
-
+```C#
+int a = 10;
+int b = 20;
+int c = a + b;
+Console.WriteLine("Když sečteme {0} a {1}, dostaneme {2}", a, b, c);
+Console.ReadKey();
+```
 
 ## Způsob zápisu programu
 
