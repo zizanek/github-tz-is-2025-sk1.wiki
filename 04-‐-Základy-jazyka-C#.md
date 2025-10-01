@@ -36,6 +36,8 @@ while(!int.TryParse(Console.ReadLine(), out first)) {
 
 ## Výstup hodnot - výpis na konzoli
 
+Zdroj: https://www.itnetwork.cz/csharp/zaklady/c-sharp-tutorial-typovy-system-podruhe-datove-typy-string
+
 Toto je velmi užitečná a přehledná cesta, jak sestavovat řetězce, a určitě se ji vyplatí mnohdy použít místo běžné konkatenace pomocí operátoru +, pokud nebazírujeme na vysoké rychlosti. 
 
 ```C#
