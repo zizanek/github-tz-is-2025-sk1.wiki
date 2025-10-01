@@ -58,6 +58,7 @@ namespace MyConsoleApp
 nebo
 
 2) Jen "vnitřek" programu, tzv. **top-level statements**
+To znamená, že můžeme psát rovnou příkazy, bez obalu, a překladač si Main metodu vytvoří sám. Ideální pro začátečníky...
 
 ```C#
 using System;
