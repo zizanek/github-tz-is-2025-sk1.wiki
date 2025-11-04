@@ -19,7 +19,7 @@ použijeme jedno pole:
 int[] numbers = new int[5];
 ```
 
-
+---
   
 
 Indexy v poli **začínají od nuly**, všechny prvky mají **stejný datový typ** (např. všechna čísla nebo všechny texty) a **velikost pole se určuje při jeho vytvoření** – později ji už nelze měnit.  
@@ -27,3 +27,13 @@ Indexy v poli **začínají od nuly**, všechny prvky mají **stejný datový ty
 Pole nám umožňuje efektivně zpracovávat více hodnot najednou – můžeme je procházet pomocí cyklu, sčítat, hledat maximum nebo minimum, či počítat průměr.  
 
 Je to jedna ze základních datových struktur, na které později navazují složitější typy, jako jsou **seznamy (List)**, **matice** nebo různé **kolekce**.
+
+---
+
+### Ukládání hodnot
+
+```csharp
+int[] cisla = new int[5]; // pole s 5 prvky
+cisla[0] = 10;            // první prvek
+cisla[1] = 25;
+```
