@@ -10,8 +10,16 @@ Místo toho, abychom měli několik proměnných pro jednotlivá čísla, může
 Místo pěti proměnných:
 
 ```csharp
-int cislo1, cislo2, cislo3, cislo4, cislo5;
+int number1, number2, number3, number4, number5;
 ```
+
+použijeme jedno pole:
+
+```csharp
+int[] numbers = new int[5];
+```
+
+
   
 
 Indexy v poli **začínají od nuly**, všechny prvky mají **stejný datový typ** (např. všechna čísla nebo všechny texty) a **velikost pole se určuje při jeho vytvoření** – později ji už nelze měnit.  
