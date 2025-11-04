@@ -16,7 +16,7 @@ int number1, number2, number3, number4, number5;
 použijeme jedno pole:
 
 ```csharp
-int[] numbers = new int[5];
+int[] number = new int[5];
 ```
 
 ---
@@ -30,10 +30,23 @@ Je to jedna ze základních datových struktur, na které později navazují slo
 
 ---
 
-### Ukládání hodnot
+### Ukládání hodnot do pole
 
 ```csharp
-int[] cisla = new int[5]; // pole s 5 prvky
-cisla[0] = 10;            // první prvek
-cisla[1] = 25;
+int[] number = new int[5]; // pole s 5 prvky
+number[0] = 10;            // první prvek
+number[1] = 25;
+```
+
+
+### Základ generátoru
+```csharp
+Random rnd = new Random();
+int[] number = new int[10];
+
+for (int i = 0; i < number.Length; i++)
+{
+    number[i] = rnd.Next(1, 100); // náhodné číslo 1–99
+    Console.WriteLine(number[i]);
+}
 ```
