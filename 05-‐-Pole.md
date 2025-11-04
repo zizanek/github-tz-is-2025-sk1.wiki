@@ -1,8 +1,18 @@
 # Datová struktura: Pole (Array)
 
-**Pole** je datová struktura, která umožňuje uložit více hodnot stejného typu pod jedním názvem. Každý prvek má své pořadové číslo (**index**), podle kterého k němu přistupujeme.  
+**Pole** (angl. array) je datová struktura, která umožňuje uložit více hodnot **stejného typu** pod jedním názvem. Každý prvek má své pořadové číslo (**index**), podle kterého k němu přistupujeme.  
 
-Místo toho, abychom měli několik proměnných pro jednotlivá čísla, můžeme použít jedno pole, které všechny hodnoty uloží přehledně na jednom místě.  
+Místo toho, abychom měli několik proměnných pro jednotlivá čísla, můžeme použít jedno pole, které všechny hodnoty uloží přehledně na jednom místě.
+
+---
+
+## Příklad
+Místo pěti proměnných:
+
+```csharp
+int cislo1, cislo2, cislo3, cislo4, cislo5;
+```
+  
 
 Indexy v poli **začínají od nuly**, všechny prvky mají **stejný datový typ** (např. všechna čísla nebo všechny texty) a **velikost pole se určuje při jeho vytvoření** – později ji už nelze měnit.  
 
