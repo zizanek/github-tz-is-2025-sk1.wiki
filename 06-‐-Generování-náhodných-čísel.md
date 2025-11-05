@@ -33,6 +33,6 @@ Typické použití:
 - výběr náhodného studenta ze seznamu,  
 - testování algoritmů s proměnlivými daty.
 
-
-
+---
+## Další zdroj k tématu pseudonáhodných čísel
 https://www.itnetwork.cz/algoritmy/matematicke/algoritmus-generovani-pseudo-nahodnych-cisel
