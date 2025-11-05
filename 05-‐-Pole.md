@@ -50,3 +50,23 @@ for (int i = 0; i < number.Length; i++)
     Console.WriteLine(number[i]);
 }
 ```
+
+---
+---
+
+## Pole jednoduše – příklad z reálného života
+
+Představme si šuplík na příbory.  
+V jednom oddílu jsou **lžičky**, v druhém **vidličky** a v dalším **nože**.  
+Každý oddíl obsahuje několik stejných věcí – přesně jako **pole** v programování.
+
+Pole lze chápat jako **řadu přihrádek**, kde je v každé uložena jedna hodnota.  
+Každá přihrádka má své **číslo (index)**, podle kterého se dá zjistit, co v ní je.  
+Například přihrádka číslo 0 může obsahovat první číslo, přihrádka číslo 1 druhé atd.  
+
+Všechny přihrádky v poli jsou určeny pro **stejný typ dat** – například všechna čísla nebo všechny texty.  
+Pole se často používá, pokud je potřeba uchovat **více hodnot najednou**, například deset náhodných čísel, deset známek nebo seznam jmen studentů.  
+
+**Shrnutí:**  
+Pole je sada přihrádek, které drží podobné věci pohromadě a umožňují k nim snadný přístup podle pořadí.
+
