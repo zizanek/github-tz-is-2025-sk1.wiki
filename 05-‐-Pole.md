@@ -56,10 +56,6 @@ for (int i = 0; i < number.Length; i++)
 
 ## Pole jednoduše – příklad z reálného života
 
-Představme si šuplík na příbory.  
-V jednom oddílu jsou **lžičky**, v druhém **vidličky** a v dalším **nože**.  
-Každý oddíl obsahuje několik stejných věcí – přesně jako **pole** v programování.
-
 Pole lze chápat jako **řadu přihrádek**, kde je v každé uložena jedna hodnota.  
 Každá přihrádka má své **číslo (index)**, podle kterého se dá zjistit, co v ní je.  
 Například přihrádka číslo 0 může obsahovat první číslo, přihrádka číslo 1 druhé atd.  
@@ -69,4 +65,40 @@ Pole se často používá, pokud je potřeba uchovat **více hodnot najednou**, 
 
 **Shrnutí:**  
 Pole je sada přihrádek, které drží podobné věci pohromadě a umožňují k nim snadný přístup podle pořadí.
+
+---
+## Asociativní pole
+
+Představme si šuplík na příbory.  
+V jednom šuplíku jsou **lžičky**, v druhém **vidličky** a v dalším **nože**.  
+Každý šuplík obsahuje několik stejných věcí – přesně jako **pole** v programování.
+
+Pro příklad s příbory by deklarace vypadala takto:
+
+```csharp
+Dictionary<string, int> pribory = new Dictionary<string, int>();
+pribory["lžičky"] = 12;
+pribory["vidličky"] = 10;
+pribory["nože"] = 8;
+```
+
+Nebo stručněji pomocí inicializátoru:
+
+```csharp
+var pribory = new Dictionary<string, int>
+{
+    { "lžičky", 12 },
+    { "vidličky", 10 },
+    { "nože", 8 }
+};
+```
+
+### Vysvětlení:
+
+Každý prvek má klíč (např. "lžičky") a hodnotu (např. 12).
+
+K hodnotě se přistupuje pomocí klíče:
+```csharp
+Console.WriteLine(pribory["vidličky"]); // vypíše 10
+```
 
