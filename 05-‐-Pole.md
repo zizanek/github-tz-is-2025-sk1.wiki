@@ -101,4 +101,4 @@ K hodnotě se přistupuje pomocí klíče:
 ```csharp
 Console.WriteLine(pribory["vidličky"]); // vypíše 10
 ```
-
+Pokud bychom se pokusili použít klíč, který neexistuje, dojde k chybě — proto se často používá kontrola `ContainsKey()`.
