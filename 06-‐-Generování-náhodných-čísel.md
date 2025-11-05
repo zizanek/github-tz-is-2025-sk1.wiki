@@ -20,7 +20,24 @@ V jazyce **C#** se používá třída **Random**, která umožňuje vytvářet n
 Programátor může určit dolní a horní mez intervalu, případně generovat desetinná čísla.  
 Pokud není zadán tzv. seed, generátor si ho vytvoří podle aktuálního času, takže výsledky budou při každém spuštění jiné.
 
----
+### Generování s využitím třídy `Random`
+```csharp
+
+Random randomNumber = new Random();
+//Random randomNumber = new Random(50);
+
+int x  randomNumber.Next(dm, hm+1);
+
+```
+
+
+### Generování s využitím třídy `RandomNumberGenerator`
+```csharp
+using System.Security.Cryptography;
+
+// Generování kryptograficky silného náhodného čísla
+int x = RandomNumberGenerator.GetInt32(dm, hm + 1);
+```
 
 ## Shrnutí
 - **Skutečně náhodná čísla** se v počítači generují obtížně – vyžadují měření fyzikálních jevů (např. šum, radioaktivitu).  
