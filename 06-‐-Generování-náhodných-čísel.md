@@ -30,6 +30,10 @@ int x  randomNumber.Next(dm, hm+1);
 
 ```
 
+- Používá **matematický algoritmus** (tzv. pseudonáhodný generátor).  
+- Čísla **vypadají náhodně**, ale jsou **plně určena seedem**.  
+- Pokud se seed zopakuje, dostaneme **stejnou sekvenci čísel**.  
+
 
 ### Generování s využitím třídy `RandomNumberGenerator`
 ```csharp
@@ -38,13 +42,22 @@ using System.Security.Cryptography;
 // Generování kryptograficky silného náhodného čísla
 int x = RandomNumberGenerator.GetInt32(dm, hm + 1);
 ```
+- Bere náhodnost z **vnějších fyzikálních jevů** – například z hardwarového šumu, pohybu myši, systémových časů nebo speciálních čipů (TPM, RNG moduly).  
+- Tyto zdroje jsou **velmi blízko skutečné náhodě**, ale stále jde o **statisticky řízený proces**, nikoli „čistou“ náhodu v matematickém smyslu.  
 
 ## Shrnutí
 - **Skutečně náhodná čísla** se v počítači generují obtížně – vyžadují měření fyzikálních jevů (např. šum, radioaktivitu).  
 - **Pseudonáhodná čísla** jsou výpočetně snadno dostupná a pro většinu aplikací naprosto dostačující.  
 - V C# k tomu slouží třída `Random`, která umožňuje rychlé a jednoduché generování náhodných hodnot.
 
-Typické použití:
+- „Skutečná“ náhoda (v absolutním smyslu) **prakticky neexistuje** - v softwaru.  
+- **`Random`** → pseudonáhodná čísla (*vypočítaná, opakovatelná*).  
+- **`RandomNumberGenerator`** → kryptograficky silná pseudonáhodnost (*velmi těžko předvídatelná*).  
+
+Z praktického hlediska je rozdíl hlavně v účelu – pro běžné programování postačí `Random`,  
+zatímco `RandomNumberGenerator` se používá tam, kde je potřeba **vyšší bezpečnost a nepředvídatelnost**.
+
+Typické použití (pseudo)náhodných čísel:
 - generování náhodných čísel do pole,  
 - simulace hodu kostkou,  
 - výběr náhodného studenta ze seznamu,  
