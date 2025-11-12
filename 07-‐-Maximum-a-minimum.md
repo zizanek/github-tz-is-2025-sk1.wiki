@@ -21,10 +21,12 @@ Hledání maxima a minima je základní algoritmus, který se často používá:
 Předpokládáme, že je největší i nejmenší.
 
 Uložíme ho do proměnných:
-`max = pole[0];`
-`min = pole[0];`
-`posMax = 0;`
-`posMin = 0;`
+```csharp
+max = pole[0];
+min = pole[0];
+posMax = 0;
+posMin = 0;
+```
 
 
 
