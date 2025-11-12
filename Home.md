@@ -6,5 +6,4 @@ Welcome to the github-tz-is-2025-sk1 wiki!
 * [04 ‐ Základy jazyka C#](https://github.com/zizanek/github-tz-is-2025-sk1/wiki/04-%E2%80%90-Z%C3%A1klady-jazyka-C%23)
 * [05 ‐ Pole](https://github.com/zizanek/github-tz-is-2025-sk1/wiki/05-%E2%80%90-Pole)
 * [06 ‐ Pseudonáhodná čísla](https://github.com/zizanek/github-tz-is-2025-sk1/wiki/06-%E2%80%90-Generov%C3%A1n%C3%AD-n%C3%A1hodn%C3%BDch-%C4%8D%C3%ADsel)
-
-
+* [07 - Maximum a minimum](https://github.com/zizanek/github-tz-is-2025-sk1/wiki/07-%E2%80%90-Maximum-a-minimum)
