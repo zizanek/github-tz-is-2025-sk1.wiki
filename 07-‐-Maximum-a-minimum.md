@@ -13,3 +13,18 @@ Hledání maxima a minima je základní algoritmus, který se často používá:
 - při porovnávání,
 - v řazení nebo statistice (rozsah hodnot).
 
+---
+
+# Postup
+
+## Na začátku vezmeme první číslo z pole.
+Předpokládáme, že je největší i nejmenší.
+
+Uložíme ho do proměnných:
+`max = pole[0];`
+`min = pole[0];`
+`posMax = 0;`
+`posMin = 0;`
+
+
+
