@@ -59,3 +59,17 @@ if (pole[i] < min)
 - max → největší číslo
 - min → nejmenší číslo
 - posMax a posMin → jejich umístění v poli
+
+---
+
+## Příklad hledání maxima a minima v poli
+
+**Pole:** `{5, 2, 8, 3, 9}`
+
+| Krok | i | hodnota | max | min | posMax | posMin |
+|:----:|:-:|:--------:|:---:|:---:|:----------:|:----------:|
+| start | 0 | 5 | 5 | 5 | 0 | 0 |
+| 1 | 1 | 2 | 5 | 2 | 0 | 1 |
+| 2 | 2 | 8 | 8 | 2 | 2 | 1 |
+| 3 | 3 | 3 | 8 | 2 | 2 | 1 |
+| 4 | 4 | 9 | 9 | 2 | 4 | 1 |
