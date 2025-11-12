@@ -28,5 +28,34 @@ posMax = 0;
 posMin = 0;
 ```
 
+## Procházíme pole od druhého prvku dál (cyklus for).
+Porovnáváme každý prvek s dosud nalezeným maximem a minimem.
 
+## Když najdeme větší číslo než je aktuální maximum:
+- uložíme ho jako nové maximum,
+- a uložíme si jeho pozici.
 
+```csharp
+if (pole[i] > max)
+{
+    max = pole[i];
+    posMax = i;
+}
+```
+
+## Když najdeme menší číslo než je aktuální minimum:
+- uložíme ho jako nové minimum,
+- a uložíme si jeho pozici.
+
+```csharp
+if (pole[i] < min)
+{
+    min = pole[i];
+    posMin = i;
+}
+```
+
+## Na konci cyklu máme
+- max → největší číslo
+- min → nejmenší číslo
+- posMax a posMin → jejich umístění v poli
