@@ -66,7 +66,7 @@ if (pole[i] < min)
 
 **Pole:** `{5, 2, 8, 3, 9}`
 
-| Krok | i | hodnota | max | min | posMax | posMin |
+| Krok | i | hodnota (pole[i]) | max | min | posMax | posMin |
 |:----:|:-:|:--------:|:---:|:---:|:----------:|:----------:|
 | start | 0 | 5 | 5 | 5 | 0 | 0 |
 | 1 | 1 | 2 | 5 | 2 | 0 | 1 |
